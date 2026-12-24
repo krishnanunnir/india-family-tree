@@ -76,7 +76,10 @@ Full details and examples live in [references/evidence-and-guardrails.md](refere
 10. **Keep namesake controls separated** — build a namesake census before merging any common name or shared house/surname token.
 
 ### Lawful Access, Privacy & RTI Ethics
-- **Respect every access boundary:** never bypass CAPTCHAs, logins, OTPs, paywalls, or rate limits. If a portal gates behind a CAPTCHA or login, stop, log `🚧`, and either hand the exact form fields to the user or switch to a sanctioned offline/RTI route.
+- **Respect every access boundary (User-in-the-Loop Handoff for CAPTCHAs/Logins):** never solve, click through, compute, or bypass CAPTCHAs, logins, OTPs, paywalls, or rate limits. When an official portal (e.g., eCourts, ECI voters/SIR, PEARL, K-SMART, Bhulekh) requires a CAPTCHA or login:
+  1. Open the official portal in a visible/shared browser tab if available—or print the exact `.gov.in` URL and form values ready to paste.
+  2. Pre-fill the non-CAPTCHA fields (state, district, village, survey/party name, date) when in a shared browser.
+  3. Pause and ask the user to complete the CAPTCHA/OTP/login directly, then read, verify, and log the returned results once they submit (or log `🚧` and switch to a sanctioned offline/RTI route if they prefer not to run it now).
 - **Home drawers & living elders first:** check family papers (tax receipts, deeds, horoscopes, pension passbooks, school certificates, manuscript colophons) before filing government requests.
 - **Protect living third parties:** never publish or expose living relatives' phone numbers, street addresses, Aadhaar/EPIC/bank IDs, or private documents in shareable outputs; never cold-contact living strangers found in public court, corporate, or electoral records without explicit user direction.
 - **Proportional, respectful RTIs:** follow RTI Act 2005 Section 6(1), Section 6(3) (custodian transfer), and Section 8(1)(j) (accept redactions for living third parties). Keep a tight budget (e.g., 2–3 targeted filings at a time) and always ask for a **minimum certified extract or written nil-survival / custodian referral**.
