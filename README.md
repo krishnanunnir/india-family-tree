@@ -34,9 +34,14 @@ git clone https://github.com/krishnanunnir/india-family-tree.git ~/.claude/skill
 git clone https://github.com/krishnanunnir/india-family-tree.git ~/.codex/skills/india-family-tree
 ```
 
-### Antigravity / Generic Skills Directory
+### Antigravity / Gemini
 ```sh
-git clone https://github.com/krishnanunnir/india-family-tree.git ~/.gemini/antigravity/skills/india-family-tree
+git clone https://github.com/krishnanunnir/india-family-tree.git ~/.gemini/config/skills/india-family-tree
+```
+
+### Pi Agent
+```sh
+git clone https://github.com/krishnanunnir/india-family-tree.git ~/.pi/agent/skills/india-family-tree
 ```
 
 Start a fresh conversation and try:
