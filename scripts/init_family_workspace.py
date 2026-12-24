@@ -156,8 +156,9 @@ private/
 **Family:** {family}
 **Primary State(s):** {state}
 
-## 1. Starting Goal
-- *(What specific branch, ancestor, or question are we investigating first?)*
+## 1. Starting Goal & Notable / Famous Ancestor Track
+- **Primary focus:** *(Which branch, ancestor, or question are we investigating first?)*
+- **Famous / notable ancestor or family legend (if any):** *(Name, era, role/story — tracked top-down separately from bottom-up statutory proof; keep historical existence `✅` distinct from proven descent `✅`/`🔶`/`📜`)*
 
 ## 2. Five-Jurisdiction Baseline (Fill per Ancestral Branch)
 - **Revenue:** State → District → Tehsil/Taluk → Village (*Mauza/Desam*) → Known Survey/Khasra/Thandaper No.

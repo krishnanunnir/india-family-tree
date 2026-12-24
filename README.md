@@ -6,7 +6,7 @@ Built from real multi-month Indian archival research, including the hard lessons
 
 ## What's Inside
 
-- [**SKILL.md**](SKILL.md) — Core research workflow: one-question-at-a-time intake, strict evidence grading (`✅` record-backed · `🔶` oral/inference · `📜` tradition · `🔎` open lead · `❓` conflict · `❌` excluded namesake · `⬜` unknown), `SOURCES.md` negative-logging discipline, 10 anti-hallucination guardrails, and privacy/RTI ethics.
+- [**SKILL.md**](SKILL.md) — Core research workflow: starts with a friendly **one-question-at-a-time quiz** (including whether the family remembers a **famous/notable ancestor or legend**, investigated on a separate top-down track alongside bottom-up statutory research), strict evidence grading (`✅` record-backed · `🔶` oral/inference · `📜` tradition · `🔎` open lead · `❓` conflict · `❌` excluded namesake · `⬜` unknown), `SOURCES.md` negative-logging discipline, 10 anti-hallucination guardrails, and privacy/RTI ethics.
 - **Reference Playbooks (`references/`):**
   - [workspace-and-interviews.md](references/workspace-and-interviews.md) — Workspace scaffold, home-drawer document audit, 6 elder-memory bias checks, bilingual WhatsApp recognition cards, and privacy-safe sharing rules.
   - [evidence-and-guardrails.md](references/evidence-and-guardrails.md) — A1–D source-quality scale, the 10 documented AI/genealogy traps to block, namesake control censuses, and conflation testing.

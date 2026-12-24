@@ -24,19 +24,23 @@ Reusable scripts in `scripts/`:
 
 ---
 
-## 1. Starting a Research Project (Interview First, One Question at a Time)
+## 1. Step 1: Quiz the User First (One Question at a Time)
 
-Do **not** launch into web searches before anchoring the family in concrete names, places, and scripts. Ask **one short question at a time** (accepting "don't know" gracefully):
+Unless the user already hands you a family tree or primary document to audit, **always begin with a short, friendly, one-question-at-a-time quiz** before running any searches. Let the user skip any question or answer "not sure."
 
-1. **Goal & focus:** Which branch or question matters most right now (one parent's side, a specific great-grandparent, an ancestral house/village, a family legend, or reconciling an existing family chart)?
-2. **Anchor generation:** Names of parents and grandparents (living or deceased), approximate birth/death decades, and whether any elders are alive to ask.
-3. **Geography & administrative identity:** State, district, tehsil/taluk/block, ancestral village/town, house/tharavad/mohalla name, and any migration history (internal move, Partition 1947, or diaspora).
-4. **Script, community & kinship:** Native script spellings of family/house names, community/tradition (patrilineal or matrilineal, caste/gotra/kula/tharavad/parish/biradari if known — purely to pick the right historical record series and inheritance law).
-5. **Occupations & home drawers:** Government/aided jobs (teacher, railway, postal, defence, PSU, civil service), professions (doctor/vaidya, lawyer, business), and whether the family holds old land tax receipts, deeds, horoscopes, pension passbooks, school certificates, or photographs.
+Ask in this order, adapting to their answers:
 
-Once you have the starting anchor:
-- Offer to initialize a dedicated workspace using `python3 scripts/init_family_workspace.py <dir>` (see [references/workspace-and-interviews.md](references/workspace-and-interviews.md)).
-- Calibrate expectations honestly using the generational slot table (`python3 scripts/indian_calendar.py --generations`): reaching the 1790s spans 254 ancestor slots across 7 generations; Indian British/Princely censuses (1871–1941) have **no named household schedules**; post-1900 lines are broadly reachable, 1850–1900 selectively via deeds/settlements/pilgrimage/parish records, and pre-1850 only on continuous landed, titled, temple, or literary lines (usually as probable inference `🔶`, not explicit parentage proof `✅`).
+1. **Earliest story & focus:** What sparked your interest—a side of the family (paternal/maternal), an ancestral village/house, or an old family story?
+2. **Famous or notable ancestor / family legend:** Is there a **famous or notable ancestor** people in the family talk about—such as a freedom fighter, traditional healer (*vaidya*/*hakim*), royal/military officer, zamindar, scholar, priest/temple founder, writer, scientist, or someone mentioned in a local book or chronicle?
+   - **Dual-track rule if yes:** Run **two separate tracks**—trace the historical figure *top-down* (gazettes, manuals, chronicles, archives) while tracing the living family *bottom-up* (home papers, land, rolls, school/service records). Grade three questions strictly apart: *(a) Is the historical person documented (`✅`)?* *(b) What do primary sources say about their village/house/children?* *(c) Is the bridge to the living family record-backed (`✅`), family memory (`🔶`), or tradition (`📜`)?* Never treat a verified historical figure as proof of descent.
+3. **Anchor generation:** Names of parents and grandparents (living or deceased), approximate birth/death decades, and whether any elders are alive to ask.
+4. **Geography & migration:** State, district, tehsil/taluk/block, ancestral village/town, house/tharavad/mohalla name, and any migration history (internal move, Partition 1947, or diaspora).
+5. **Script, community & kinship:** Native script spellings of family/house names, and community/kinship background (patrilineal or matrilineal, caste/gotra/kula/tharavad/parish/biradari if comfortable sharing—used strictly to pick the right historical record series and inheritance law).
+6. **Careers & home drawers:** Government/aided jobs (teacher, railway, postal, defence, PSU, civil service), notable professions, and any papers at home (land tax receipts, deeds, horoscopes, pension passbooks, school certificates, wedding cards, manuscripts).
+
+Once the quiz gives you a concrete anchor:
+- Offer to scaffold a clean workspace using `python3 scripts/init_family_workspace.py <dir>` (see [references/workspace-and-interviews.md](references/workspace-and-interviews.md)).
+- Calibrate expectations honestly using the generational slot table (`python3 scripts/indian_calendar.py generations`): reaching the 1790s spans 254 ancestor slots across 7 generations; Indian British/Princely censuses (1871–1941) have **no named household schedules**; post-1900 lines are broadly reachable, 1850–1900 selectively via deeds/settlements/pilgrimage/parish records, and pre-1850 only on continuous landed, titled, temple, or literary lines (usually as probable inference `🔶`, not explicit parentage proof `✅`).
 
 ---
 

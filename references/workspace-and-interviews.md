@@ -1,6 +1,20 @@
 # Workspace Layout, Home-Drawer Audit, Elder Interviews & Sharing
 
-## 1. Single-Source-of-Truth Workspace Layout
+## 1. The Opening User Quiz & Famous-Ancestor Track
+
+When starting with a brand-new user, run a **short, warm, one-question-at-a-time quiz** (skip any question freely; jump straight into auditing if they already bring a tree or primary record):
+
+1. **Opening hook:** *"Which side of your family—or what earliest family story—would you like to explore first?"*
+2. **Famous / notable ancestor check:** *"Is there any famous or notable ancestor people in your family talk about (a freedom fighter, traditional doctor/healer, military/royal figure, writer, temple/institution founder, scientist, or local legend)? Even a vague story helps!"*
+   - If **yes**, log it as a **Top-Down Historical Track** separate from the **Bottom-Up Lineage Track**. Check: (a) what contemporary/primary records actually document that person, (b) whether any published tradition links them to the family's village/house, and (c) what exact intervening generations are missing. Watch especially for **fame/legend inflation** (pulling an 1800s figure forward into living memory) and **village namesake conflation**.
+3. **Anchor names & living elders:** Parents, grandparents, rough decades, and which elders are alive to ask.
+4. **Ancestral place & migration:** State, district, tehsil/taluk, village/town, house/tharavad/mohalla name, and any Partition/urban/overseas migration.
+5. **Native script & kinship:** Native-script spellings and patrilineal vs matrilineal tradition (to target the right land/deed/archive series).
+6. **Careers & home papers:** Government/aided jobs, professions, and what sits in home drawers right now.
+
+---
+
+## 2. Single-Source-of-Truth Workspace Layout
 
 Keep every family research project in one clean folder (ideally a private Git repository so every correction has version history). Scaffold it automatically with:
 
@@ -22,7 +36,7 @@ python3 scripts/init_family_workspace.py /path/to/my-family --family "Surname / 
 
 ---
 
-## 2. The Home-Drawer Audit (Always Before Online or RTI Search)
+## 3. The Home-Drawer Audit (Always Before Online or RTI Search)
 
 One afternoon sorting a grandparent's trunk or file folder routinely saves months of government applications. Ask the family to photograph (front and back, plus cover/last page):
 
@@ -44,7 +58,7 @@ One afternoon sorting a grandparent's trunk or file folder routinely saves month
 
 ---
 
-## 3. Conducting Elder Interviews & Memory-Consistency Audits
+## 4. Conducting Elder Interviews & Memory-Consistency Audits
 
 ### Interview Rules
 - **Record verbatim in the elder's own language and script** (plus informant name and date). Never "tidy up" conflicting details silently.
@@ -57,7 +71,7 @@ One afternoon sorting a grandparent's trunk or file folder routinely saves month
 Elders in their 70s–90s preserve priceless truth, but six predictable memory shifts occur across Indian oral histories. Treat every oral name as a separate `🔶` token until cross-checked:
 
 1. **Generation compression (telescoping):** Attributing one remembered grandparent couple to *both* sides of a cousin marriage or collapsing two generations 20 years apart into one couple.
-2. **Same-initial / phonetic name swap:** Swapping two similar names from the same generation (e.g., *Parameswaran* vs *Padmanabhan*, *Raghavan* vs *Ramachandran*, *Harishankar* vs *Harinarayan*). Always anchor by **ancestral house / village / spouse**, not given name alone.
+2. **Same-initial / phonetic name swap:** Swapping two similar names from the same generation (e.g., *Raghavan* vs *Ramachandran*, *Harishankar* vs *Harinarayan*, *Suryanarayana* vs *Satyanarayana*). Always anchor by **ancestral house / village / spouse**, not given name alone.
 3. **Fame / legend inflation (pulling ancestors forward):** Pulling a famous figure from 150 years ago (a royal physician, freedom fighter, pandit, or zamindar) forward into living memory, or blending a locally famous practitioner into the family tree. Always ask for **exact name, house/mohalla, and town**.
 4. **Recycled revered names:** Indian families routinely reuse a grandfather's, grandmother's, or deified ancestor's name across generations. Never merge a ~1900 ancestor with an ~1800 ancestor just because the name and village match.
 5. **Kinship-rule anomaly (swapped sibling link):** Memory usually remembers *"they were first cousins"* accurately, but may swap *which* parents were siblings. Check against the community's marriage rules (e.g., cross-cousin preferred vs parallel-cousin taboo in South India; gotra/sapinda rules in North India; both cousin types permitted in Muslim families) to frame a sharp **diagnostic question** — never treat the rule itself as proof.
@@ -65,7 +79,7 @@ Elders in their 70s–90s preserve priceless truth, but six predictable memory s
 
 ---
 
-## 4. Bilingual WhatsApp / Phone Recognition Card Template
+## 5. Bilingual WhatsApp / Phone Recognition Card Template
 
 Send short, respectful, non-leading cards that an elder (or a relative reading aloud to them) can answer in two minutes via voice note:
 
@@ -81,7 +95,7 @@ Send short, respectful, non-leading cards that an elder (or a relative reading a
 
 ---
 
-## 5. Sharing & Presenting a Family Tree Responsibly
+## 6. Sharing & Presenting a Family Tree Responsibly
 
 When turning a research workspace into a shareable document or static website for family gatherings:
 
