@@ -16,6 +16,8 @@ Built from real multi-month Indian archival research, including the hard lessons
 - **Reusable Helper Scripts (`scripts/`):**
   - [scripts/init_family_workspace.py](scripts/init_family_workspace.py) — Scaffolds a clean private research repo (`FAMILY_TREE.md`, `SOURCES.md`, `GAPS.md`, `research/INDEX.md`, `SHAREABLE-SUMMARY.md`, `.gitignore`).
   - [scripts/indian_calendar.py](scripts/indian_calendar.py) — Converts Kollam/M.E., Vikram Samvat, Saka, Bengali San, Fasli (North/South), Nanakshahi, and Hijri ↔ Gregorian ranges, plus ancestor-slot tables and age-gap plausibility checks.
+  - [scripts/archive_org_search.py](scripts/archive_org_search.py) — Searches 894,000+ digitized Indian Central & State Gazettes (`collection:gazetteofindia`) and Digital Library of India (`collection:digitallibraryindia`) via official `archive.org` APIs with direct visual-verification links.
+  - [scripts/legacy_fonts.py](scripts/legacy_fonts.py) — Decodes legacy **Kruti Dev 010 / DevLys 010** Hindi/Marathi government PDF text to Unicode Devanagari.
   - [scripts/kerala_sir2002/](scripts/kerala_sir2002/parse_sir2002.py) — Optional Kerala CEO SIR-2002 Karthika-ASCII booth PDF fetcher (`%PDF-` verified), EPIC-stripping parser, and household searcher.
 
 ---
@@ -59,7 +61,22 @@ python3 scripts/indian_calendar.py generations --birth-year 1995 --depth 8
 python3 scripts/indian_calendar.py check-gap --older 43 --younger 37
 ```
 
-### 3. Optional Kerala SIR-2002 Karthika booth PDF tools
+### 3. Search digitized Indian Gazettes & Colonial Manuals on `archive.org`
+```sh
+# Catalog/title search across Digital Library of India (colonial gazettes, manuals, gazetteers)
+python3 scripts/archive_org_search.py '"Madras" "Gazette"' --preset dli --mode meta --rows 5
+
+# Inside-page full-text search across 894k+ Indian Central & State Gazettes (narrow by --year!)
+python3 scripts/archive_org_search.py '"Pass List" "High School"' --preset kerala-gazette --year 1957
+```
+
+### 4. Decode legacy Kruti Dev 010 Hindi/Marathi PDF text
+```sh
+echo 'jke dqekj firk' | python3 scripts/legacy_fonts.py krutidev
+# -> राम कुमार पिता
+```
+
+### 5. Optional Kerala SIR-2002 Karthika booth PDF tools
 Requires Python 3 and Poppler (`brew install poppler` on macOS or `apt install poppler-utils` on Debian/Ubuntu):
 ```sh
 # Download one user-selected official CEO Kerala PDF (verifies %PDF- header)

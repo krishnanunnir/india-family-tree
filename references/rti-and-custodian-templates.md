@@ -7,7 +7,9 @@ Before filing ANY RTI or custodian email, run through five checks:
 1. **Home drawers & living elders first:** Never burden a public office for a date, PPO number, or survey number that already sits inside a grandparent's file folder.
 2. **Proportionality budget:** File **2–3 focused, surgical requests** at a time in your own name — never carpet-file 20 vague applications across every office in a district.
 3. **Know the exact statutory levers (RTI Act, 2005):**
-   - **Portals:** Central Ministries/BARC/Railways/Defence/NAI → `rtionline.gov.in`; State offices → your State's Online RTI Portal (or postal IPO/DD of ₹10 to the PIO).
+   - **Official `.gov.in` Portals (avoid paid third-party RTI intermediary sites!):**
+     - **Central Government** (Railways, Defence, BARC/DAE, Postal, Central PSUs, NAI): `rtionline.gov.in`
+     - **State Online RTI Portals:** Maharashtra (`rtionline.maharashtra.gov.in`), UP (`rtionline.up.gov.in`), Karnataka (`rtionline.karnataka.gov.in`), Tamil Nadu (`rtionline.tn.gov.in`), Kerala (`rtiportal.kerala.gov.in`), Gujarat (`onlinerti.gujarat.gov.in`), Rajasthan (`rti.rajasthan.gov.in` via SSO), Delhi (`rtionline.delhi.gov.in`), Haryana (`rtiharyana.gov.in`), Punjab (`rtipunjab.gov.in`), Odisha (`rtionline.odisha.gov.in`), Andhra Pradesh (`rtionline.ap.gov.in`), Telangana (`rti.telangana.gov.in`), MP (`rti.mp.gov.in`). States without a unified state portal (e.g., Bihar, West Bengal, several NE states) accept postal RTI applications with a ₹10 Indian Postal Order (IPO) or DD addressed to the department PIO.
    - **Fee & Clock:** ₹10 application fee; **30-day** statutory reply period under Section 7(1); additional copying fee (typically ₹2/page) notified before dispatch.
    - **Section 6(1):** Request **specific, existing public records** (registers, indexes, extracts, metadata) — NOT open-ended research questions or "please trace my ancestors."
    - **Section 6(3):** Explicitly invite transfer to the true custodian if the record has moved (e.g., school → BEO/AEO/DEO; new SRO → old parent SRO).
@@ -153,4 +155,22 @@ From public catalogues, institutional directories, or releasable archival holdin
 - whether any public catalogue entry, souvenir, minutes book, or digitized scan survives and how to access it remotely.
 
 Please do not disclose private residential addresses, telephone numbers, or restricted personal data of living persons. A catalogue reference, custodian referral, or "no further public metadata held" reply is fully sufficient.
+```
+
+### Template H — North India *Shajra Nasb / Misal Haqiyat* or 1947 Evacuee Property Claim Copy (*Naqal*)
+```text
+To: Public Information Officer / Copying Agency, Office of the [Deputy Commissioner / Sadar Kanungo / District Record Room (Sadar Daftar) / Custodian of Evacuee Property], [District], [State]
+
+Subject: Certified Copy (Naqal) / Availability Query — Historical [Shajra Nasb (Misal Haqiyat) / 1947 Displaced Persons Compensation Claim] for [Village / Mauza], [Tehsil]
+
+Sir/Madam,
+
+I am a descendant researching documented family history and request either a certified copy (Naqal) procedure or availability confirmation for the following historical revenue/rehabilitation record:
+
+- Revenue Village (*Mauza*) & Tehsil / District: [Name — include pre-1947 village, thana, tehsil & district if Partition claim]
+- Known Khewat / Khata / Khasra / Claim File No.: [Number, if known]
+- Ancestor / Common Landholder / Claimant Name(s): [Names in English + regional script / Urdu spelling if known]
+- Target Settlement / Period: [e.g., 1900–1947 Misal Haqiyat Shajra Nasb, or 1948–1960 Evacuee Property Compensation Claim]
+
+Please advise: (1) whether the relevant volume/file survives in the District Record Room (*Sadar Daftar*) or State Archives, (2) the exact script (Urdu Nastaliq / regional script) and official fee/procedure for obtaining a certified photocopy (*Naqal*), or (3) a written nil-survival or Section 6(3) custodian referral. No personal data of living third parties is requested.
 ```
