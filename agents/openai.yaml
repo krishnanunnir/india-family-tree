@@ -1,0 +1,4 @@
+interface:
+  display_name: "India Family Tree"
+  short_description: "Evidence-graded Indian family tree & archival research across all states"
+  default_prompt: "Use $india-family-tree to help me research my Indian family tree, organize our workspace, verify leads carefully, and plan elder interviews, online record checks, and RTI/archive requests."
